@@ -1,0 +1,69 @@
+:root{
+  --bs-primary-rgb: 224,39,38;
+  --bs-primary: #e02726;
+}
+
+:root{
+  --bs-secondary-rgb: 228,228,228;
+  --bs-secondary: #E4E4E4;
+}
+
+:root{
+  --bs-dark-rgb: 0,0,0;
+  --bs-dark: #000000;
+}
+
+.brand-logo {
+  max-width: 3rem;
+}
+
+#hero {
+  height: 500px;
+  background-color: #E4E6DB;
+  background-image: url(../images/homepage-images/homepage-hero.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+#hero-showcase {
+  height: 500px;
+  background-color: #E4E6DB;
+  background-image: url(../images/showcase-images/showcase-hero.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+#hero-services {
+  height: 500px;
+  background-color: #E4E6DB;
+  background-image: url(../images/services-images/services-hero.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img-top {
+  max-height: 10rem;
+  margin-top: 0.75rem;
+}
+
+#showcase-col {
+  margin: 0, auto;
+}
+
+
+.link-style{
+  text-decoration: none;
+  color: white;
+}
+
+.service-photo {
+  max-width: 20em;
+}
